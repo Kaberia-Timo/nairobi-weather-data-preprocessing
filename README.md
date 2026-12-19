@@ -69,7 +69,7 @@ The corrected means use the available observations in their original units prior
 
 The project uses Python 3, pandas and requests, with Google Colab for interactive execution.
 
-1. Open Google Colab and upload the project notebook once it is added to this repository.
+1. [Open the executed notebook in Google Colab](https://colab.research.google.com/github/Kaberia-Timo/nairobi-weather-data-preprocessing/blob/main/CCD7202_Nairobi_Weather_Analysis.ipynb), or download the notebook and upload it to Colab.
 2. Run the cells in order, starting with the source download. Internet access is required.
 3. Review the profiling and before/after outputs and validation checks.
 4. Download the generated `nairobi_weather_processed.csv` from the runtime.
@@ -89,10 +89,10 @@ df = pd.read_csv(
 ## Repository files
 
 - `README.md` — dataset, method, observed results and reproduction instructions.
-- `CCD7202_Nairobi_Weather_Analysis.ipynb` — planned upload of the executed Colab notebook.
-- `nairobi_weather_processed.csv` — planned upload of the processed dataset.
+- [`CCD7202_Nairobi_Weather_Analysis.ipynb`](CCD7202_Nairobi_Weather_Analysis.ipynb) — executed Colab notebook with code, explanations and outputs.
+- [`nairobi_weather_processed.csv`](nairobi_weather_processed.csv) — validated processed dataset (360 rows, 28 columns).
 
-The original student submission files are pending upload.
+The notebook and processed CSV are provided as verified project artifacts; the personalised academic report is kept private.
 
 ## Attribution
 
